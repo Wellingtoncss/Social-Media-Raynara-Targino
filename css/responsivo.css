@@ -1,0 +1,117 @@
+@media (max-width: 1000px){
+
+    /*ESTILO DO MENU*/
+    .menu-desktop{
+        display: none;
+    }
+    .btn-menu-mobile, .menu-mobile{
+        display: block;
+    }
+
+    /*ESTILO DA HERO*/
+section.hero{
+    background-color: var(--corazulmarinho); 
+}
+
+.hero > .interface{
+    text-align: center;
+    gap: 120px;
+    flex-direction: column-reverse;
+}
+
+.hero .img-hero img{
+  max-width: 320px;
+}
+
+.hero .txt-hero{
+    padding-top:50px;
+}
+
+
+.hero .txt-hero h1{
+    font-size: 4rem;
+    color: var(--corlarnja);
+    font-weight: 300;
+}
+
+.hero .txt-hero h1 span{
+    color: var(--corazul);
+    display: block;
+    font-weight: 700;
+    font-size: 6.5rem;
+     font-family: "Ephesis", cursive;
+}
+
+.hero .txt-hero p{
+    font-size: 1.5rem;
+}
+
+
+/*Estilo do sobremim */
+.sobre-mim > .interface{
+    flex-direction: column;
+    gap: 64px;
+}
+
+.sobre-mim .txt-sobre p{
+    font-size: 1.3rem;
+}
+
+/*ESTILO DO SLIDER*/
+
+.slider .slider-container .slider-box{
+    text-align: center;
+}
+
+.slider .slider-box .texto-slider h2{
+    font-size: 2.8rem;
+}
+
+h1.titulo-section{
+    font-size: 3.7rem;
+    text-align: center;
+}
+
+/*Estilo dos video*/
+.video-galeria > .interface{
+    padding-top: 10px;    
+}
+
+
+/*Estilo do contato*/
+.contato .interface{
+    flex-direction: column;
+    gap: 35px;
+}
+.contato form{
+    width: 100%;
+}
+
+.contato form input, .contato form textarea{
+    width: 100%;
+    padding: 16px 10px;
+    background: transparent;
+    border: 2px solid var(--corlarnja);
+    outline: none;
+    color: var(--corazul);
+    font-size: 1.1rem;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.contato form .tel-proj{
+    display: block;
+}
+
+/*Estilo do footer*/
+footer > .interface{ 
+    flex-direction: column-reverse;
+    gap: 32px;
+    text-align: center;
+}
+
+}
+
+    
+
+

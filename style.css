@@ -1,0 +1,508 @@
+/*Esse é o primeiro comando na parte de css, rezetar o documento*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Saira", sans-serif;
+}
+
+:root{
+    --corazulmarinho:#484a70;
+    --corpreto:#000;
+    --corbranco:#ffffff;
+    --corazul:#dce3ec;
+    --corlarnja:#CF6F33;
+    --text-secondary: #000000;
+    --text-tertiary: #000000;
+}
+
+html{
+    font-size: 92.5%;
+}
+
+.interface{
+    max-width: 1380px;
+    padding: 0 3%;
+    margin: 0 auto;
+}
+
+body{
+    font-variant: var(--corazulmarinho);
+}
+
+button{
+    background-color: transparent;
+    border: 2px solid var(--corlarnja);
+    border-radius: 10px;
+    color: var(--corlarnja);
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: .5s;
+}
+
+button:hover{
+    background-color: transparent;
+    border: 2px solid var(--corazul);
+    color: var(--corazul);
+    
+}
+
+h1.titulo-section{
+    font-size: 4rem;
+    color: var(--corlarnja);
+}
+
+h1.titulo-section span{
+    color: var(--corazul);
+}
+
+/*Agora inicia-se o estilo do cabeçalho*/
+header{
+    background-color: transparent;
+    padding: 9px 0;
+    position: absolute;
+    width: 100%;
+    z-index: 999999999;
+}
+
+header > .interface{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .logotipo-cabecalho img{
+  max-width: 2cqh;
+}
+
+header nav.menu-desktop ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 86px;
+}
+
+header nav.menu-desktop a{
+    color: var(--corlarnja);
+    text-decoration: none;
+    font-size: 1.3rem;
+    transition: .4s;
+}
+
+header nav.menu-desktop a:hover{
+    color: var(--corazul);
+}
+
+header nav.menu-desktop button{
+    width: 144px;
+    height: 40px;
+}
+/*Fim*/
+
+/*ESTILO DO MENU-MOBILE*/
+
+.btn-menu-mobile{
+    font-size: 3.8rem;
+    color: var(--corlarnja);
+}
+.menu-mobile{
+    position: fixed;
+    top: 0;
+    left: 100%;
+    width: 100%;
+    height: 100vh;
+    background-color: #CF6F33;
+    text-align: right;
+    padding: 32px;
+    pointer-events: none;
+    transition: .2s;
+}
+
+.menu-mobile ul{
+    list-style: none;
+    padding: 64px 0;
+}
+
+.menu-mobile ul li a{
+    color: var(--corazul);
+    font-size: 2.5rem;
+    text-decoration: none;
+    padding: 24px;
+    display: block;
+    transition: .2s;
+}
+
+.menu-mobile ul li a:hover{
+    background-color: var(--corazulmarinho);
+}
+
+.menu-mobile .bi-x-lg{
+    font-size: 2rem;
+    color: var(--corazulmarinho);
+}
+.menu-mobile.abrir-menu{
+    left: 0;
+    pointer-events: initial;
+}
+
+.btn-menu-mobile, .menu-mobile{
+    display: none;
+}
+
+
+
+
+/*Estilo da hero*/
+section.hero{
+    background-color: var(--corazulmarinho);
+    padding-top: 144px;  
+}
+
+.hero > .interface{
+    display: flex;
+    align-items: center;
+    gap: 120px;
+}
+
+.hero .img-hero{
+  line-height: 0;
+  display: flex;
+}
+
+.hero .txt-hero{
+    padding-top:120px;
+}
+
+
+.hero .txt-hero h1{
+    font-size: 3.5rem;
+    color: var(--corlarnja);
+    font-weight: 300;
+}
+
+.hero .txt-hero h1 span{
+    color: var(--corazul);
+    display: block;
+    font-weight: 700;
+    font-size: 5.5rem;
+    font-family: "Ephesis", cursive;
+}
+
+.hero .txt-hero p{
+    color: var(--corazul);
+    line-height: 1.6;
+    font-size: 1.2rem;
+    margin: 24px 0;
+}
+
+.hero .txt-hero button{
+    width: 200px;
+    height: 48px;
+}
+
+
+
+
+
+/*Estilo do sobremim */
+.section.sobre-mim{
+    padding: 80px 0;
+    padding-top: 20px;
+}
+
+.sobre-mim > .interface{
+    background-color: var(--corazulmarinho);
+    display: flex;
+    align-items: center;
+    gap: 96px;
+    justify-content: space-between;
+}
+
+.sobre-mim .txt-sobre p{
+    color: var(--corazul);
+    text-align: justify;
+    line-height: 1.6rem;
+    margin: 24px 0px;
+}
+
+.sobre-mim .btn-redes button, footer .btn-redes button{
+    width: 56px;
+    height: 56px;
+    font-size: 24px;
+    margin-right: 8px;
+}
+
+/*ESTILO DO skills*/
+section.skills{
+    background-color: var(--corazulmarinho);
+    border-top: 1px solid var(--corlarnja);
+    padding-top: 70px;
+}
+
+
+
+
+/*ESTILO DO SLIDER*/
+.slider{
+    background-color: var(--corazulmarinho);
+    height: 100vh;
+    position: relative;
+}
+
+.slider .slider-container .slider-box{
+    padding-top: 10px;
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: .5s;
+}
+
+.slider .slider-box img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    margin: 0 auto;
+}
+
+.slider .slider-box::after{
+    content: '';
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(to top, #000000d7, transparent);
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.slider .slider-box .texto-slider{
+    position: absolute;
+    left: 10%;
+    top: 35%;
+    color: var(--corazul);
+    z-index: 1;
+    width: 80%;
+    max-width: 600px;
+}
+
+.slider .slider-box .texto-slider h2{
+    font-size: 4rem;
+}
+
+@keyframes animatexto{
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.slider .slider-box.ativo h2, 
+.slider .slider-box.ativo p{
+    transform: translateY(60px);
+    opacity: 0;
+    animation: animatexto .5s ease-in-out .7s  forwards;
+}
+
+.slider .slider-box.ativo h2{
+    animation-delay: 1s;
+}
+
+.slider-container .slider-box.ativo{
+    opacity: 1;
+    z-index: 11111;
+}
+
+/*SETAS*/
+.setas{
+    width: 100%;
+    height: 100%;
+    padding: 0 4%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 22222;
+}
+
+.setas button{
+    width: 40px;
+    height: 40px;
+    background-color: #928c8c;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: .1s;
+}
+
+.setas button:hover{
+    background-color: aliceblue;
+}
+
+/*BOTÕES DE NAVEGAÇÃO*/
+.btn-nav-box{
+    width: 100%;
+    position: absolute;
+    left: 0;
+    bottom: 50px;
+    z-index: 777777;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-nav-box .btn-nav{
+    width: 30px;
+    height: 10px;
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.btn-nav-box .btn-nav:hover{
+    background-color: #fff;
+}
+
+.btn-nav-box .btn-nav.ativo{
+    background-color: #fff;
+}
+
+/*Estilo dos video*/
+.video-galeria > .interface{
+    background-color: var(--corazulmarinho);
+    font-size: 3rem;
+    text-align: center;
+    
+}
+
+.video-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.video-container .video{
+   height: 20rem;
+   width: 20rem; 
+   margin: 3rem;
+   box-shadow: 0 .5rem 1rem rgba(0, 0, 0, 0.5);
+   overflow: hidden;
+   border-radius: 1rem;
+}
+
+.video-container .video video{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+
+.video-container .video video:hover{
+    transition: .2s linear;
+    transform: scale(1.3);
+}
+
+.video-container .video .active{
+    position: fixed;
+    top: 50%; 
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: auto;
+    width: 80%;
+    box-shadow: 0 0 0 100vh rgba(0, 0, 0, 0.7);
+    z-index: 1;
+}
+
+.video-container .video .active:hover{
+    transition: none;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+
+/*Estilo do contato*/
+section.contato{
+    padding: 80px 0;
+    background-color: var(--corazulmarinho);
+}
+
+.contato .interface{
+    display: flex;
+    justify-content: space-between;
+}
+
+.contato .txt-contato p{
+    color: var(--corlarnja);
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 16px 0;
+}
+
+.contato .txt-contato p i{
+    color: var(--corazul);
+    font-size: 2rem;
+}
+.contato form{
+    width: 50%;
+}
+
+.contato form input, .contato form textarea{
+    width: 100%;
+    padding: 16px 10px;
+    background: transparent;
+    border: 2px solid var(--corlarnja);
+    outline: none;
+    color: var(--corazul);
+    font-size: 1.1rem;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.contato form .tel-proj{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.contato form textarea{
+    resize: none;
+    height: 150px;
+}
+
+.contato form .btn-enviar input{
+    border-color: var(--corazul);
+    transition: .5s;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+.contato form .btn-enviar input:hover{
+    background-color: var(--corazul);
+    color: var(--corlarnja);
+    font-weight: 600;
+}
+
+/*Estilo do footer*/
+footer{
+    background-color: var(--corazulmarinho);
+    padding: 40px 0;
+}
+
+footer > .interface{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--corazul);
+}
+
+footer .logo-footer img{
+    max-width: 160px;
+    margin-bottom: 16px;
+}
